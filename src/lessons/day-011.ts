@@ -59,7 +59,8 @@ export const lesson: Lesson = {
       title: "The pattern",
       body: [
         "Did you notice? The **t** became a copy of the next sound — but only for **c, j** (palate), **ṭ** (roof of the mouth) and **l**.",
-        "Before **k** or **p** it stayed **t**: those sounds are made far from where the shift happens.",
+        "**l** is made near the teeth too. There the **t** takes on its whole sound.",
+        "Before **k** or **p** it stayed **t**. This change happens only before certain sounds, and k and p aren’t among them.",
       ].join("\n"),
       callout: {
         tone: "caution",
@@ -93,7 +94,7 @@ export const lesson: Lesson = {
         {
           text: "tap ca",
           correct: false,
-          why: "p is made with the lips — the opposite end of the mouth from the palate.",
+          why: "p is made with the lips, not at the palate where c is made.",
         },
       ],
     },

@@ -91,7 +91,7 @@ export const week: Week = {
       options: [
         { text: "tat ca", correct: false, why: "c is a palate sound and pulls the final t toward the palate, so it changes." },
         { text: "tac ca", correct: true, why: "Yes — the final t becomes a copy of the c that follows." },
-        { text: "tap ca", correct: false, why: "p is a lip sound: the opposite end of the mouth from the palate." },
+        { text: "tap ca", correct: false, why: "p is made with the lips, not at the palate where c is made." },
         { text: "tad ca", correct: false, why: "d is still made at the teeth. The t has to move to the palate." },
       ],
     },

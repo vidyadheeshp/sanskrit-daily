@@ -48,7 +48,7 @@
       resultDev: "तल्लभते",
       out: "l",
       changed: true,
-      note: "The t becomes a copy of the next sound: l.",
+      note: "l is made near the teeth too. Here the t takes on its whole sound and becomes l.",
     },
     {
       id: "karoti",
@@ -66,7 +66,7 @@
       resultDev: "तत्पठति",
       out: "t",
       changed: false,
-      note: "p is made at the lips, far from where the shift happens. Nothing changes.",
+      note: "p is not one of the sounds that pulls the t. Nothing changes.",
     },
   ];
 
