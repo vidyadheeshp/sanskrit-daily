@@ -20,8 +20,8 @@ export const lesson: Lesson = {
       id: "hook",
       title: "From watching to predicting",
       body: [
-        "Last time you saw that a final **t** becomes a copy of the next sound, but only when that sound is **c, j, ṭ or l**.",
-        "Today you do it yourself. Look at the sound that comes next, and ask: *is it one of the four?*",
+        "Last time you saw that a final **t** becomes a copy of the next sound when that sound is **c, j, ṭ or l**.",
+        "Today we practise just those, plus **k** and **p**, where it stays. Look at the sound that comes next and predict what happens.",
       ].join("\n"),
     },
     {
@@ -68,7 +68,7 @@ export const lesson: Lesson = {
       options: [
         { text: "{च|ca}", correct: false, why: "c is one of the four, so the t becomes c." },
         { text: "{जयति|jayati}", correct: false, why: "j is one of the four, so the t becomes j." },
-        { text: "{करोति|karoti}", correct: true, why: "Yes. k is not one of the four, so nothing pulls the t and it stays." },
+        { text: "{करोति|karoti}", correct: true, why: "Yes. Before k, the t stays." },
         { text: "{लभते|labhate}", correct: false, why: "l is one of the four, so the t becomes l." },
       ],
     },
@@ -79,7 +79,7 @@ export const lesson: Lesson = {
       prompt: "Why does {तत् पठति|tat paṭhati} stay as it is?",
       options: [
         { text: "Because {पठति|paṭhati} is a verb", correct: false, why: "Whether the next word is a verb does not matter here. What matters is the sound it starts with." },
-        { text: "Because p is not one of c, j, ṭ or l, so nothing pulls the t", correct: true, why: "Exactly. The rule only looks at the sound that follows." },
+        { text: "Because p is not one of the sounds that pulls the t. Before p it stays", correct: true, why: "Exactly. What matters is the sound that follows." },
         { text: "Because the word is too long", correct: false, why: "Length does not matter. Only the first sound of the next word does." },
       ],
     },
@@ -100,7 +100,7 @@ export const lesson: Lesson = {
     {
       kind: "recap",
       id: "recap",
-      rule: "To predict the joining, look at the next sound: if it is **c, j, ṭ or l** the final **t** becomes a copy of it; otherwise it stays.",
+      rule: "If the next sound is **c, j, ṭ or l**, the final **t** becomes a copy of it. Before **k** or **p**, it stays. (Other sounds come in later lessons.)",
       example: { dev: "तत् + लभते = तल्लभते", iast: "tat + labhate = tal labhate" },
     },
   ],

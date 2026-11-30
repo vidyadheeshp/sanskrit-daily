@@ -58,7 +58,7 @@ export const lesson: Lesson = {
       id: "pattern",
       title: "The pattern",
       body: [
-        "Did you notice? The **t** became a copy of the next sound — but only for **c, j** (palate), **ṭ** (roof of the mouth) and **l**.",
+        "Did you notice? The **t** became a copy of the next sound when that sound was **c, j** (palate), **ṭ** (roof of the mouth) or **l**.",
         "**l** is made near the teeth too. There the **t** takes on its whole sound.",
         "Before **k** or **p** it stayed **t**. This change happens only before certain sounds, and k and p aren’t among them.",
       ].join("\n"),
@@ -193,7 +193,7 @@ export const lesson: Lesson = {
         {
           text: "tat karoti",
           correct: true,
-          why: "Right — k is not one of the sounds that triggers this change, so the t stays.",
+          why: "Right — before k, the t stays.",
         },
         {
           text: "tak karoti",

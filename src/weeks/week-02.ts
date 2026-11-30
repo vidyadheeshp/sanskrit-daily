@@ -112,7 +112,7 @@ export const week: Week = {
       options: [
         { text: "{तत् + च|tat + ca}", correct: false, why: "c pulls the t, giving {तच्च|tac ca}." },
         { text: "{तत् + जयति|tat + jayati}", correct: false, why: "j pulls the t, giving {तज्जयति|taj jayati}." },
-        { text: "{तत् + पठति|tat + paṭhati}", correct: true, why: "Yes. p is not one of c, j, ṭ, l, so nothing pulls the t." },
+        { text: "{तत् + पठति|tat + paṭhati}", correct: true, why: "Yes. Before p, the t stays." },
         { text: "{तत् + लभते|tat + labhate}", correct: false, why: "l pulls the t, giving {तल्लभते|tal labhate}." },
       ],
     },
@@ -125,7 +125,7 @@ export const week: Week = {
         { text: "{तच् च|tac ca}", correct: false, why: "This one is fine: the t copied the c." },
         { text: "{तज् जयति|taj jayati}", correct: false, why: "This one is fine: the t copied the j." },
         { text: "{तल् लभते|tal labhate}", correct: false, why: "This one is fine: the t copied the l." },
-        { text: "{तच् करोति|tac karoti}", correct: true, why: "Yes — k is not one of c, j, ṭ, l, so the t stays: {तत् करोति|tat karoti}." },
+        { text: "{तच् करोति|tac karoti}", correct: true, why: "Yes — before k, the t stays: {तत् करोति|tat karoti}." },
       ],
     },
     {
