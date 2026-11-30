@@ -56,7 +56,7 @@ export const lesson: Lesson = {
       prompt: "Which verb ending goes with {अहं|ahaṃ} (“I”)?",
       hint: "Think of {पठामि|paṭhāmi} and {गच्छामि|gacchāmi}.",
       options: [
-        { text: "-ति", correct: false, why: "-ति is for “you / he / she”, as in {करोति|karoti}." },
+        { text: "-ति", correct: false, why: "-ति goes with {भवान्|bhavān} / {भवती|bhavatī} (polite “you”), and with “he” or “she”, as in {करोति|karoti}." },
         { text: "-मि", correct: true, why: "Yes. -मि is the “I” ending: {पठामि|paṭhāmi}, {पिबामि|pibāmi}." },
         { text: "-ṃ", correct: false, why: "-ṃ marks the thing the action lands on, such as {जलं|jalaṃ}. It is not a verb ending." },
       ],
@@ -128,7 +128,7 @@ export const lesson: Lesson = {
       prompt: "In which of these does the final t of {तत्|tat} stay as it is?",
       options: [
         { text: "{तत् + च|tat + ca}", correct: false, why: "c pulls the t, giving {तच्च|tac ca}." },
-        { text: "{तत् + करोति|tat + karoti}", correct: true, why: "Yes. k is not one of c, j, ṭ, l, so the t stays." },
+        { text: "{तत् + करोति|tat + karoti}", correct: true, why: "Yes. Before k, the t stays." },
         { text: "{तत् + लभते|tat + labhate}", correct: false, why: "l pulls the t, giving {तल्लभते|tal labhate}." },
       ],
     },
