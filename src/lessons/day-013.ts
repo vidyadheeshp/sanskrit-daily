@@ -70,7 +70,7 @@ export const lesson: Lesson = {
       prompt: "Build {तत्|tat} + {करोति|karoti} (“does”). Be careful: does anything change?",
       tiles: ["{तत्|tat}", "{करोति|karoti}", "{तक्|tak}", "{तच्|tac}"],
       answer: ["{तत्|tat}", "{करोति|karoti}"],
-      why: "k is not one of the four, so the t stays: tat karoti.",
+      why: "Before k, the t stays: tat karoti.",
     },
     {
       kind: "exercise",
@@ -87,7 +87,7 @@ export const lesson: Lesson = {
     {
       kind: "recap",
       id: "recap",
-      rule: "To join {तत्|tat} with the next word, copy the next sound if it is **c, j, ṭ or l** (taj jayati, tal labhate); otherwise keep the **t** (tat karoti).",
+      rule: "To join {तत्|tat} with the next word: if it starts with **c, j, ṭ or l**, copy that sound (taj jayati, tal labhate). Before **k** or **p**, keep the **t** (tat karoti). (Other sounds come in later lessons.)",
       example: { dev: "तत् + जयति = तज्जयति", iast: "tat + jayati = taj jayati" },
     },
   ],
