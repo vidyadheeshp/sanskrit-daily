@@ -203,7 +203,7 @@ export const lesson: Lesson = {
         {
           text: "tad karoti",
           correct: false,
-          why: "d is a voiced sound; k is unvoiced, so there is no reason for the t to become voiced. (Voicing is a later lesson.)",
+          why: "The t doesn't become d here. Before k, it stays.",
         },
       ],
     },

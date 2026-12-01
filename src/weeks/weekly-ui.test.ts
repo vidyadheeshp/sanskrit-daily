@@ -148,7 +148,7 @@ describe("weekly check", () => {
     await goto("#/archive");
     expect(page()).toContain("Week 1 check and badge");
     expect(page()).toContain("Week 2 check and badge");
-    expect(page()).not.toContain("Week 3 check"); // lessons 15–21 aren't written yet, so no check is offered
+    expect(page()).not.toContain("Week 4 check"); // lessons 22–28 aren't written yet, so no check is offered
     store.completeWeek(1);
     await goto("#/archive");
     const entry = Array.from(document.querySelectorAll("a")).find((a) => a.textContent?.includes("Week 1 check"))!;

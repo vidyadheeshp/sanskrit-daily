@@ -6,7 +6,7 @@ import { z } from "zod";
 
 const text = z.string().min(1);
 
-export const WIDGETS = ["place-chart", "sandhi-demo", "reveal-cards", "word-by-word"] as const;
+export const WIDGETS = ["place-chart", "sandhi-demo", "reveal-cards", "word-by-word", "number-game"] as const;
 export const RHYTHMS = ["new", "recognize", "build", "review", "culture", "challenge"] as const;
 
 const callout = z.object({

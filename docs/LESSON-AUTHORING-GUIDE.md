@@ -56,7 +56,7 @@ Steps run in order. The **last step must be `recap`**.
 { kind: "demo", id: "try-sandhi", title: "Try it", widget: "sandhi-demo",
   prompt: "Pick a following letter and watch the final t.", requiredInteractions: 3 }
 ```
-`widget` must be a registered widget: `reveal-cards`, `word-by-word`, `place-chart` or `sandhi-demo`. New widgets
+`widget` must be a registered widget: `reveal-cards`, `word-by-word`, `place-chart`, `sandhi-demo` or `number-game`. New widgets
 are code changes — open an issue first, and prefer reusable data-driven ones.
 
 **`reveal-cards`** is the one to reach for first for vocabulary: each tap opens a word into its

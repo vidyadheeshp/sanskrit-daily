@@ -46,20 +46,16 @@ Days 1–7 are all conversation; after that the two tracks alternate.
 | 12 | recognize | Predict the joined form | draft written |
 | 13 | build | Build the joined form | draft written |
 | 14 | review | Fortnight review (weeks 1 and 2 mixed) | draft written |
-| 15 | new | **"Where?"** — *kutra*, *ahaṃ devālayaṃ gacchāmi* | |
-| 16 | recognize | Which question word? (*kim / kutra / kaḥ*) | |
-| 17 | build | Build a question and its answer | |
-| 18 | new | Voiced vs unvoiced — the "buzz" test | |
-| 19 | review | Places + voicing | |
-| 20 | culture | Why the alphabet is ordered the way it is | |
-| 21 | challenge | Sort-the-letters puzzle | |
-| 22 | new | Consonant sandhi II: *tat + jayati → taj jayati* | |
-| 23 | recognize | Predict the joined form | |
-| 24 | build | Build the joined form | |
-| 25 | new | Consonant sandhi III: *bhagavat + gītā → bhagavadgītā*, *tad bhavati* | |
-| 26 | new | Vowel sandhi: *mā + astu → māstu*, *deva + ālaya → devālaya* | |
-| 27 | culture | A subhāṣita that shows sandhi | |
-| 28 | challenge | Un-join the sandhi (viccheda) | |
+| 15 | new | **What is this?** *etat kim?* and everyday objects | draft written |
+| 16 | recognize | This or that: *etat / tat* | draft written |
+| 17 | new | **Where?** *kutra, atra, tatra* | draft written |
+| 18 | build | **Where are you going?** | draft written |
+| 19 | new | **Numbers 1 to 10**, with a number game | draft written |
+| 20 | challenge | Number games and big numbers (100 to a crore) | draft written |
+| 21 | review | Week 3 review | draft written |
+| 22-28 | | **Week 4 (planned):** body parts with emojis, pictures or icons, and engaging quizzes. The sandhi lessons planned here move later | |
+
+> The separate voiced/unvoiced lesson is dropped for now (no audio is planned).
 
 > Week 2 (lessons 8–14) is written as drafts (`reviewed: false`), to be reviewed one by one before each opens. The old sandhi draft is now lesson 11; `src/lessons/drafts/` is empty. The Week 2 weekly check (`src/weeks/week-02.ts`) is written as a draft too.
 

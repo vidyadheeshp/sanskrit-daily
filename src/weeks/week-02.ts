@@ -9,7 +9,7 @@ export const week: Week = {
   title: "Week 2 check",
   reviewed: false,
   credits: ["Draft written with Claude; awaiting review"],
-  next: "Next week: asking “where?”, the difference between buzzing and plain sounds, and more joining of words.",
+  next: "Next week: naming things around you, asking “where?”, and counting in Sanskrit.",
   questions: [
     {
       kind: "exercise",

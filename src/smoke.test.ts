@@ -97,6 +97,11 @@ async function autoplay(lesson: Lesson) {
       if (step.widget === "reveal-cards" || step.widget === "place-chart" || step.widget === "sandhi-demo") {
         const cards = Array.from(document.querySelectorAll<HTMLButtonElement>(".place-btn"));
         for (const c of cards.slice(0, step.requiredInteractions)) await clickEl(c);
+      } else if (step.widget === "number-game") {
+        // Try each option in turn until enough rounds are solved (a wrong pick just disables that button).
+        for (let i = 0; i < step.requiredInteractions * 4 && cont().disabled; i++) {
+          await clickEl(document.querySelector<HTMLButtonElement>(".num-opt:not([disabled])")!);
+        }
       } else if (step.widget === "word-by-word") {
         for (const t of Array.from(document.querySelectorAll<HTMLButtonElement>(".wbw-tile"))) await clickEl(t);
       } else {

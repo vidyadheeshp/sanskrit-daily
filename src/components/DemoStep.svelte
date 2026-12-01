@@ -5,6 +5,7 @@
   import SandhiDemo from "./SandhiDemo.svelte";
   import RevealCards from "./RevealCards.svelte";
   import WordByWord from "./WordByWord.svelte";
+  import NumberGame from "./NumberGame.svelte";
 
   let { step, onDone }: { step: DemoStep; onDone: () => void } = $props();
 </script>
@@ -17,6 +18,8 @@
   <SandhiDemo required={step.requiredInteractions} {onDone} />
 {:else if step.widget === "reveal-cards"}
   <RevealCards cards={step.cards ?? []} required={step.requiredInteractions} {onDone} />
+{:else if step.widget === "number-game"}
+  <NumberGame required={step.requiredInteractions} {onDone} />
 {:else if step.widget === "word-by-word"}
   <WordByWord sentences={step.sentences ?? []} required={step.requiredInteractions} {onDone} />
 {/if}
