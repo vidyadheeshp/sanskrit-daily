@@ -2,7 +2,7 @@ import type { Lesson } from "../lib/schema";
 
 export const lesson: Lesson = {
   number: 15,
-  title: "What is this?",
+  title: "Naming things: एतत् किम्?",
   concept: "naming-things",
   teaser: "Point at a book and ask in two words: एतत् किम्? Can you guess what it means?",
   rhythm: "new",
