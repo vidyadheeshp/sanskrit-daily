@@ -19,7 +19,22 @@ WhatsApp has no safe, official way to post automatically from a script, so this 
 
 One-time set-up (in the WhatsApp phone app): *Updates* tab -> *+* -> *New channel* -> name it "Dine Dine · Sanskrit Daily", add the logo, then copy the channel link and put it wherever you share the site.
 
-Every morning the deploy sends the text to you, so there is nothing to run:
+### Morning email at 6:30 AM IST (Google Apps Script)
+
+GitHub's scheduled runs can start many hours late (in late November 2026 the 6:00 AM IST run started in the afternoon), so the morning email comes from a timer in your own Google account instead. Every build writes `daily-posts.json` into the site, and builds include lessons two days ahead, so a late build does not delay the mail.
+
+One-time set-up, after the site with `daily-posts.json` is deployed:
+
+1. Go to **script.google.com**, signed in to the account that should receive the mail, and choose **New project**. Name it "Dine Dine morning post".
+2. Replace the contents of `Code.gs` with [apps-script/daily-post-email.gs](apps-script/daily-post-email.gs), then save.
+3. Pick `setUp` in the function menu and press **Run**. Approve the permissions (send mail as you, fetch a web page, run on a timer). Google warns that the app is unverified because it is your own script.
+4. A test mail for today's lesson arrives straight away.
+
+The timer fires within about 15 minutes of 6:30. To stop it, delete the trigger under **Triggers** (clock icon). If a lesson is missing, you get a mail saying so.
+
+### Backup: the GitHub issue email
+
+The deploy also sends the text, but only as punctually as GitHub runs it:
 
 1. At 6:00 AM IST the daily deploy publishes the lesson. When the site is live, a final step (`notify` in `.github/workflows/deploy.yml`, text from `scripts/post-issue.ts`) opens a GitHub issue titled "Post today's lesson: #N ...", assigned to the repository owner, and closes it again straight away to keep the list tidy.
 2. GitHub **emails** you the issue, with the WhatsApp text (and an optional LinkedIn text) in code blocks. The GitHub mobile app also gives a push notification if you install it and leave notifications on.

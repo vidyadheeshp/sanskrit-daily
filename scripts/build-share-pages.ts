@@ -7,7 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { publishThrough } from "../src/lib/schedule";
-import { basePath, esc, loadLessons, readSchedule, root, siteUrl, todayUTC } from "./lib";
+import { basePath, esc, linkedinPost, loadLessons, readSchedule, root, siteUrl, todayUTC, whatsappPost } from "./lib";
 
 const dist = join(root, "dist");
 const schedule = readSchedule();
@@ -69,6 +69,22 @@ for (const l of lessons) {
   const dir = join(dist, "d", String(l.number));
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), html);
+}
+
+// Ready-to-paste posts for the morning email (docs/apps-script/daily-post-email.gs reads this file).
+// Only lessons in this build are listed. Post links must be absolute, so it needs a site URL.
+if (site) {
+  const posts = lessons.map((l) => {
+    const url = `${site}d/${l.number}/`;
+    return {
+      number: l.number,
+      title: l.title,
+      url,
+      whatsapp: whatsappPost(l, url, `${site}d/1/`),
+      linkedin: linkedinPost(l, url, `${site}d/1/`),
+    };
+  });
+  writeFileSync(join(dist, "daily-posts.json"), JSON.stringify({ launchDate: schedule.launchDate, posts }));
 }
 
 // Site-wide preview tags on the home page.
