@@ -30,6 +30,8 @@ One-time set-up, after the site with `daily-posts.json` is deployed:
 3. Pick `setUp` in the function menu and press **Run**. Approve the permissions (send mail as you, fetch a web page, run on a timer). Google warns that the app is unverified because it is your own script.
 4. A test mail for today's lesson arrives straight away.
 
+**Flashcards:** each build also draws three cards (hook, quiz, answer; 1080 x 1350) for the newest five lessons with `scripts/build-cards.ts`, and the mail attaches that day's three. The text comes straight from the lesson, so read the cards before posting, and fix the lesson if one is wrong. After changing the Apps Script file, paste the new version into the project and save; run `sendTodaysPost` to test.
+
 The timer fires within about 15 minutes of 6:30. To stop it, delete the trigger under **Triggers** (clock icon). If a lesson is missing, you get a mail saying so.
 
 ### Backup: the GitHub issue email
