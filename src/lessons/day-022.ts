@@ -33,7 +33,7 @@ export const lesson: Lesson = {
     },
     {
       kind: "explain", id: "endings", title: "Three kinds of ending",
-      body: "Look at the last sound: {नेत्रम्|netram} ends in **-म्**, {कर्णः|karṇaḥ} in **-ः**, {नासिका|nāsikā} in **-आ**. Sanskrit nouns come in three groups (genders), and each has its own endings. {मम|mama} works with all of them.",
+      body: "Look at the last sound: {नेत्रम्|netram} ends in **-म्**, {कर्णः|karṇaḥ} in **-ः**, {नासिका|nāsikā} in **-आ**. Sanskrit nouns come in three groups (genders). The ending often gives a clue, but not always. {मम|mama} works with all of them.",
       callout: { tone: "note", text: "The group of a body word is not about the body part. It is simply how the word behaves, like gender in many languages." },
     },
     {
