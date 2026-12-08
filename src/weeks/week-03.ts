@@ -30,11 +30,11 @@ export const week: Week = {
       why: "that + fruit.",
     },
     {
-      kind: "exercise", id: "q-here", type: "choice", prompt: "Which word means “here”?",
+      kind: "exercise", id: "q-everywhere", type: "choice", prompt: "Which word means “everywhere”?",
       options: [
-        { text: "{अत्र|atra}", correct: true, why: "Yes: here." },
-        { text: "{तत्र|tatra}", correct: false, why: "That means “there”." },
-        { text: "{कुत्र|kutra}", correct: false, why: "That asks “where?”" },
+        { text: "{सर्वत्र|sarvatra}", correct: true, why: "Yes: sarva (all) + tra." },
+        { text: "{अन्यत्र|anyatra}", correct: false, why: "That means “elsewhere”." },
+        { text: "{अत्र|atra}", correct: false, why: "That means “here”." },
       ],
     },
     {
@@ -68,6 +68,12 @@ export const week: Week = {
         { text: "{शतम्|śatam}", correct: false, why: "That is 100." },
         { text: "{लक्षम्|lakṣam}", correct: false, why: "That is a lakh." },
       ],
+    },
+    {
+      kind: "exercise", id: "q-smoke", type: "tiles", prompt: "Build “Where there is smoke, there is fire.”",
+      tiles: ["{यत्र|yatra}", "{धूमः|dhūmaḥ}", "{तत्र|tatra}", "{अग्निः|agniḥ}", "{कुत्र|kutra}"],
+      answer: ["{यत्र|yatra}", "{धूमः|dhūmaḥ}", "{तत्र|tatra}", "{अग्निः|agniḥ}"],
+      why: "yatra opens the first half and tatra answers it. kutra would ask a question.",
     },
   ],
 };
