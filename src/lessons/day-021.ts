@@ -33,7 +33,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-words", type: "match", reviewItem: true,
       prompt: "Match each word with its meaning.",
-      pairs: [["{कुत्र|kutra}", "where?"], ["{अत्र|atra}", "here"], ["{फलम्|phalam}", "fruit"], ["{गृहम्|gṛham}", "home"], ["{सप्त|sapta}", "seven"]],
+      pairs: [["{कुत्र|kutra}", "where?"], ["{सर्वत्र|sarvatra}", "everywhere"], ["{फलम्|phalam}", "fruit"], ["{गृहम्|gṛham}", "home"], ["{सप्त|sapta}", "seven"]],
     },
     {
       kind: "exercise", id: "q-school", type: "tiles", reviewItem: true,
@@ -41,6 +41,15 @@ export const lesson: Lesson = {
       tiles: ["{अहं|ahaṃ}", "{विद्यालयं|vidyālayaṃ}", "{गच्छामि|gacchāmi}", "{गच्छति|gacchati}", "{तत्र|tatra}"],
       answer: ["{अहं|ahaṃ}", "{विद्यालयं|vidyālayaṃ}", "{गच्छामि|gacchāmi}"],
       why: "I + to school + I go.",
+    },
+    {
+      kind: "exercise", id: "q-yatra", type: "choice", reviewItem: true,
+      prompt: "Which word completes this? ___ {धूमः|dhūmaḥ} {तत्र|tatra} {अग्निः|agniḥ} (Where there is smoke, there is fire.)",
+      options: [
+        { text: "{यत्र|yatra}", correct: true, why: "Yes: yatra opens the first half and tatra answers it." },
+        { text: "{कुत्र|kutra}", correct: false, why: "That one asks a question: “where?”" },
+        { text: "{अन्यत्र|anyatra}", correct: false, why: "That means “elsewhere”." },
+      ],
     },
     {
       kind: "exercise", id: "q-big", type: "choice",
@@ -53,8 +62,8 @@ export const lesson: Lesson = {
     },
     {
       kind: "recap", id: "recap",
-      rule: "Name it ({एतत्|etat} / {तत्|tat}), find it ({कुत्र|kutra} / {अत्र|atra} / {तत्र|tatra}), count it ({एकम्|ekam} to {दश|daśa}).",
-      example: { dev: "पुस्तकं कुत्र? तत्र।", iast: "pustakaṃ kutra? tatra." },
+      rule: "Name it ({एतत्|etat} / {तत्|tat}), find it ({कुत्र|kutra} / {अत्र|atra} / {तत्र|tatra} / {अन्यत्र|anyatra} / {सर्वत्र|sarvatra} / {यत्र|yatra}), count it ({एकम्|ekam} to {दश|daśa}).",
+      example: { dev: "पुस्तकं कुत्र? पुस्तकं तत्र।", iast: "pustakaṃ kutra? pustakaṃ tatra." },
     },
   ],
 };
