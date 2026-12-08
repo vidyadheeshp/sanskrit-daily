@@ -53,7 +53,13 @@ Days 1–7 are all conversation; after that the two tracks alternate.
 | 19 | new | **Numbers 1 to 10**, with a number game | draft written |
 | 20 | challenge | Number games and big numbers (100 to a crore) | draft written |
 | 21 | review | Week 3 review | draft written |
-| 22-28 | | **Week 4 (planned):** body parts with emojis, pictures or icons, and engaging quizzes. The sandhi lessons planned here move later | |
+| 22 | new | **Your face:** mukham, netram, karṇaḥ, nāsikā, jihvā, dantaḥ (with emoji) | draft written |
+| 23 | culture | The sound groups are named after body parts (kaṇṭhya, tālavya…) | draft written |
+| 24 | new | **Head, hands and feet:** śiraḥ, keśaḥ, bāhuḥ, hastaḥ, hṛdayam, pādaḥ | draft written |
+| 25 | recognize | Point and name: a picture game | draft written |
+| 26 | build | Count your body (with the number game) | draft written |
+| 27 | challenge | Body words in everyday words (netradāna, hastākṣara…) | draft written |
+| 28 | review | Week 4 review | draft written |
 
 > The separate voiced/unvoiced lesson is dropped for now (no audio is planned).
 
