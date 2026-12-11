@@ -29,7 +29,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-heart", type: "choice", guided: true,
       prompt: "❤️ Which word is this?",
-      hint: "It is used in many Indian languages too.",
+      hint: "It is also the Hindi word hriday.",
       options: [
         { text: "{हृदयम्|hṛdayam}", correct: true, why: "Yes: heart." },
         { text: "{मुखम्|mukham}", correct: false, why: "That is the face 😀." },
@@ -48,7 +48,7 @@ export const lesson: Lesson = {
         { text: "{पादः|pādaḥ}", correct: true, why: "Yes: the foot is far from your face." },
         { text: "{नासिका|nāsikā}", correct: false, why: "The nose is on your face." },
         { text: "{नेत्रम्|netram}", correct: false, why: "The eye is on your face." },
-        { text: "{जिह्वा|jihvā}", correct: false, why: "The tongue is in your mouth, on your face." },
+        { text: "{जिह्वा|jihvā}", correct: false, why: "The tongue is in your mouth, part of your face." },
       ],
     },
     {
