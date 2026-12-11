@@ -20,7 +20,7 @@ export const lesson: Lesson = {
         "You can count to ten in Sanskrit, and you know words for your body. Today you put them together.",
         "One new word: {अङ्गुलिः|aṅguliḥ}, a **finger** ☝️.",
       ].join("\n"),
-      callout: { tone: "caution", text: "In a full sentence, the number and the noun change form together. Here we answer with the number alone." },
+      callout: { tone: "caution", text: "In a full sentence, the number and the noun change form together. Here we answer with the number alone, using the neuter forms from lesson 19, even though some of these body words are masculine or feminine." },
     },
     {
       kind: "demo", id: "game", title: "Warm-up count", widget: "number-game",
@@ -73,7 +73,7 @@ export const lesson: Lesson = {
     },
     {
       kind: "recap", id: "recap",
-      rule: "{अङ्गुलिः|aṅguliḥ} finger. One hand: {पञ्च|pañca} fingers · both hands: {दश|daśa} · eyes and ears: {द्वे|dve} each.",
+      rule: "{अङ्गुलिः|aṅguliḥ} finger. One hand: {पञ्च|pañca} fingers · both hands: {दश|daśa} · eyes and ears: {द्वे|dve} each (neuter form).",
       example: { dev: "मम अङ्गुलिः।", iast: "mama aṅguliḥ." },
     },
   ],
