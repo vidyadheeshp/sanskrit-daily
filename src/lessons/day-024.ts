@@ -21,10 +21,10 @@ export const lesson: Lesson = {
       prompt: "Tap each picture and point to that part of your body.", requiredInteractions: 6,
       cards: [
         { word: "🙆 {शिरः|śiraḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{शिरः|śiraḥ}", meaning: "head" }], meaning: "my head", use: "At the top of the body." },
-        { word: "💇 {केशः|keśaḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{केशः|keśaḥ}", meaning: "hair" }], meaning: "my hair", use: "One hair, or hair on the head." },
-        { word: "💪 {बाहुः|bāhuḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{बाहुः|bāhuḥ}", meaning: "arm" }], meaning: "my arm", use: "From the shoulder down." },
+        { word: "💇 {केशः|keśaḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{केशः|keśaḥ}", meaning: "hair" }], meaning: "my hair", use: "Hair, usually on the head." },
+        { word: "💪 {बाहुः|bāhuḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{बाहुः|bāhuḥ}", meaning: "arm" }], meaning: "my arm", use: "The whole arm, shoulder to hand." },
         { word: "✋ {हस्तः|hastaḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{हस्तः|hastaḥ}", meaning: "hand" }], meaning: "my hand", use: "As in {हस्ताक्षरम्|hastākṣaram}, handwriting or signature." },
-        { word: "❤️ {हृदयम्|hṛdayam}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{हृदयम्|hṛdayam}", meaning: "heart" }], meaning: "my heart", use: "Used in many Indian languages too." },
+        { word: "❤️ {हृदयम्|hṛdayam}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{हृदयम्|hṛdayam}", meaning: "heart" }], meaning: "my heart", use: "The same word (hṛday, hriday) is used in Hindi and other languages." },
         { word: "🦶 {पादः|pādaḥ}", parts: [{ text: "{मम|mama}", meaning: "my" }, { text: "{पादः|pādaḥ}", meaning: "foot" }], meaning: "my foot", use: "Also the “foot” or quarter-line of a verse." },
       ],
     },
