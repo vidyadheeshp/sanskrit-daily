@@ -20,6 +20,7 @@ export const lesson: Lesson = {
         "In week 2 you met five places where sounds are made, each with a Sanskrit name.",
         "Each name is a body word with **-य** (-ya) added, meaning “belonging to”. So a {दन्त्य|dantya} sound “belongs to the teeth”.",
       ].join("\n"),
+      callout: { tone: "caution", text: "Each group also holds a few sounds outside these rows, such as the vowel {अ|a} with the throat group. Here we only look at the five rows." },
     },
     {
       kind: "demo", id: "places", title: "From body word to sound group", widget: "reveal-cards",
