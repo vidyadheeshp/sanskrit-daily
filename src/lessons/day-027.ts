@@ -11,12 +11,12 @@ export const lesson: Lesson = {
   credits: ["Draft written with Claude; awaiting review"],
   reviewed: false,
   sources: [
-    "Compounds in everyday use in Indian languages: netradāna, hastākṣara, dantavaidya, hastapādāsana. A reviewer should check the forms and glosses",
+    "Compounds in everyday use in Indian languages: netradāna, hastākṣara, dantavaidya, pādahastāsana. A reviewer should check the forms and glosses",
   ],
   steps: [
     {
       kind: "explain", id: "hook", title: "Words inside words",
-      body: "Sanskrit often joins two words into one. Many of these joined words are still used every day in Indian languages, and several start with a body word you now know.",
+      body: "Sanskrit often joins two words into one. Many of these joined words are still used every day in Indian languages, and several start with a body word you now know. In the joined word, the first part drops its ending.",
     },
     {
       kind: "demo", id: "compounds", title: "Take them apart", widget: "reveal-cards",
@@ -24,8 +24,8 @@ export const lesson: Lesson = {
       cards: [
         { word: "{नेत्रदानम्|netradānam}", parts: [{ text: "{नेत्र|netra}", meaning: "eye" }, { text: "{दानम्|dānam}", meaning: "gift, donation" }], meaning: "eye donation", use: "Seen on hospital and charity posters." },
         { word: "{हस्ताक्षरम्|hastākṣaram}", parts: [{ text: "{हस्त|hasta}", meaning: "hand" }, { text: "{अक्षरम्|akṣaram}", meaning: "letter" }], meaning: "handwriting, a signature", use: "The two a sounds join into one long ā." },
-        { word: "🦷 {दन्तवैद्यः|dantavaidyaḥ}", parts: [{ text: "{दन्त|danta}", meaning: "tooth" }, { text: "{वैद्यः|vaidyaḥ}", meaning: "doctor" }], meaning: "a dentist", use: "Common in Kannada and other languages." },
-        { word: "🧘 {हस्तपादासनम्|hastapādāsanam}", parts: [{ text: "{हस्त|hasta}", meaning: "hand" }, { text: "{पाद|pāda}", meaning: "foot" }, { text: "{आसनम्|āsanam}", meaning: "posture" }], meaning: "the hand-to-foot yoga pose", use: "A forward bend: hands reach the feet." },
+        { word: "🦷 {दन्तवैद्यः|dantavaidyaḥ}", parts: [{ text: "{दन्त|danta}", meaning: "tooth" }, { text: "{वैद्यः|vaidyaḥ}", meaning: "doctor" }], meaning: "a dentist", use: "Used in Kannada, Hindi and other languages." },
+        { word: "🧘 {पादहस्तासनम्|pādahastāsanam}", parts: [{ text: "{पाद|pāda}", meaning: "foot" }, { text: "{हस्त|hasta}", meaning: "hand" }, { text: "{आसनम्|āsanam}", meaning: "posture" }], meaning: "the foot-hand yoga pose", use: "A forward bend: hands reach the feet. The two a sounds in hasta + āsana join into one long ā." },
       ],
     },
     {
@@ -45,7 +45,7 @@ export const lesson: Lesson = {
         ["{नेत्रदानम्|netradānam}", "eye donation"],
         ["{हस्ताक्षरम्|hastākṣaram}", "signature"],
         ["{दन्तवैद्यः|dantavaidyaḥ}", "dentist"],
-        ["{हस्तपादासनम्|hastapādāsanam}", "hand-to-foot pose"],
+        ["{पादहस्तासनम्|pādahastāsanam}", "foot-hand pose"],
       ],
     },
     {
@@ -59,16 +59,16 @@ export const lesson: Lesson = {
     },
     {
       kind: "exercise", id: "q-yoga", type: "choice",
-      prompt: "🧘 In {हस्तपादासनम्|hastapādāsanam}, which two body parts meet?",
+      prompt: "🧘 In {पादहस्तासनम्|pādahastāsanam}, which two body parts meet?",
       options: [
-        { text: "hands and feet", correct: true, why: "Yes: hasta + pāda." },
+        { text: "hands and feet", correct: true, why: "Yes: pāda (foot) + hasta (hand)." },
         { text: "head and heart", correct: false, why: "That would be śiras and hṛdaya." },
         { text: "eyes and ears", correct: false, why: "That would be netra and karṇa." },
       ],
     },
     {
       kind: "recap", id: "recap",
-      rule: "Body words live inside everyday words: {नेत्रदानम्|netradānam} eye donation · {हस्ताक्षरम्|hastākṣaram} signature · {दन्तवैद्यः|dantavaidyaḥ} dentist · {हस्तपादासनम्|hastapādāsanam} hand-to-foot pose",
+      rule: "Body words live inside everyday words: {नेत्रदानम्|netradānam} eye donation · {हस्ताक्षरम्|hastākṣaram} signature · {दन्तवैद्यः|dantavaidyaḥ} dentist · {पादहस्तासनम्|pādahastāsanam} foot-hand pose",
       example: { dev: "दन्त + वैद्यः = दन्तवैद्यः", iast: "danta + vaidyaḥ = dantavaidyaḥ" },
     },
   ],
