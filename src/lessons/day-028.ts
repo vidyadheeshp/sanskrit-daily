@@ -7,7 +7,7 @@ export const lesson: Lesson = {
   teaser: "From शिरः to पादः: name, find and count your body in Sanskrit. How much do you remember?",
   rhythm: "review",
   minutes: 6,
-  prerequisites: [22, 23, 24, 26, 27],
+  prerequisites: [22, 23, 24, 25, 26, 27],
   credits: ["Draft written with Claude; awaiting review"],
   reviewed: false,
   sources: ["Material from lessons 22 to 27"],
@@ -62,6 +62,15 @@ export const lesson: Lesson = {
         { text: "{दश|daśa}", correct: true, why: "Yes: ten." },
         { text: "{पञ्च|pañca}", correct: false, why: "That is one hand." },
         { text: "{अष्ट|aṣṭa}", correct: false, why: "That is eight." },
+      ],
+    },
+    {
+      kind: "exercise", id: "q-compound", type: "choice", reviewItem: true,
+      prompt: "Which body part is hidden in {दन्तवैद्यः|dantavaidyaḥ}, a dentist?",
+      options: [
+        { text: "the tooth 🦷", correct: true, why: "Yes: danta (tooth) + vaidya (doctor)." },
+        { text: "the eye 👁️", correct: false, why: "The eye is netra, as in netradānam." },
+        { text: "the foot 🦶", correct: false, why: "The foot is pāda, as in pādahastāsanam." },
       ],
     },
     {
