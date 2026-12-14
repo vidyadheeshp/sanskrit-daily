@@ -4,7 +4,7 @@ export const lesson: Lesson = {
   number: 30,
   title: "Breakfast with Rāma",
   concept: "daily-routine",
-  teaser: "🥛🍌🍚 Breakfast is served. Flip the cards, find the pairs, and tell Rāma what you are eating.",
+  teaser: "🥛🥭🍚 Breakfast is served. Flip the cards, find the pairs, and tell Rāma what you are eating.",
   rhythm: "build",
   minutes: 6,
   prerequisites: [6, 29],
@@ -22,7 +22,7 @@ export const lesson: Lesson = {
       pairs: [
         ["🥛", "{दुग्धम्|dugdham}"],
         ["🍚", "{अन्नम्|annam}"],
-        ["🍎", "{फलम्|phalam}"],
+        ["🥭", "{फलम्|phalam}"],
         ["💧", "{जलम्|jalam}"],
         ["😋", "{खादामि|khādāmi}"],
       ],
@@ -36,6 +36,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहं फलं खादामि|ahaṃ phalaṃ khādāmi}", correct: true, why: "I am eating fruit." },
             { text: "{अहं फलं पिबामि|ahaṃ phalaṃ pibāmi}", correct: false, why: "You would be drinking the fruit!" },
+            { text: "{अहं फलं खादति|ahaṃ phalaṃ khādati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
           ],
         },
         {
@@ -43,6 +44,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{न, अहं जलं पिबामि|na, ahaṃ jalaṃ pibāmi}", correct: true, why: "No, I am drinking water." },
             { text: "{न, अहं जलं खादामि|na, ahaṃ jalaṃ khādāmi}", correct: false, why: "Water is for drinking: {पिबामि|pibāmi}." },
+            { text: "{आम्, अहं दुग्धं खादामि|ām, ahaṃ dugdhaṃ khādāmi}", correct: false, why: "Milk is for drinking, not eating." },
           ],
         },
       ],
