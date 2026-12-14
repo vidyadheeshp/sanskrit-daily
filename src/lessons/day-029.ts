@@ -34,6 +34,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{सुप्रभातं राम|suprabhātaṃ rāma}!", correct: true, why: "Good morning, Rāma! {सुप्रभातम्|suprabhātam} means “a good dawn”." },
             { text: "{पुनः मिलामः|punaḥ milāmaḥ}!", correct: false, why: "That is goodbye. He has only just arrived!" },
+            { text: "{धन्यवादाः|dhanyavādāḥ}!", correct: false, why: "That is thank you. Greet him back." },
           ],
         },
         {
@@ -41,6 +42,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहम् उत्तिष्ठामि|aham uttiṣṭhāmi}", correct: true, why: "I am getting up. With “I”, the verb ends in -मि." },
             { text: "{अहम् उत्तिष्ठति|aham uttiṣṭhati}", correct: false, why: "-ति is for someone else. You are “I”: use -मि." },
+            { text: "{मम नाम सीता|mama nāma sītā}", correct: false, why: "That answers “What is your name?”" },
           ],
         },
         {
@@ -48,6 +50,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{आम्, अहं जलं पिबामि|ām, ahaṃ jalaṃ pibāmi}", correct: true, why: "{आम्|ām} means yes." },
             { text: "{आम्, अहं जलं पिबति|ām, ahaṃ jalaṃ pibati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
+            { text: "{आम्, भवती जलं पिबति|ām, bhavatī jalaṃ pibati}", correct: false, why: "That says “you are drinking”. Talk about yourself with {अहं|ahaṃ}." },
           ],
         },
       ],
