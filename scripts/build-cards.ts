@@ -9,10 +9,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseInline } from "../src/lib/markup";
-import type { ChoiceStep, Lesson } from "../src/lib/schema";
+import type { Lesson } from "../src/lib/schema";
 import { publishThrough } from "../src/lib/schedule";
-import { seededShuffle } from "../src/lib/shuffle";
-import { esc, loadLessons, readSchedule, root, siteUrl, todayUTC } from "./lib";
+import { esc, loadLessons, quizOf, quizOptions, readSchedule, root, siteUrl, todayUTC } from "./lib";
 
 /** Cards are drawn only for the last few lessons in the build, to keep builds quick. */
 const NEWEST = 5;
@@ -40,19 +39,6 @@ function rich(src: string): string {
       return esc(t.text);
     })
     .join("");
-}
-
-/** The first choice question short enough to fit on a card, preferring one without a hint. */
-function quizOf(l: Lesson): ChoiceStep | undefined {
-  const fits = l.steps.filter(
-    (s): s is ChoiceStep =>
-      s.kind === "exercise" &&
-      s.type === "choice" &&
-      s.options.length <= 4 &&
-      s.prompt.length <= 140 &&
-      s.options.every((o) => o.text.length <= 80),
-  );
-  return fits.find((s) => !s.guided) ?? fits[0];
 }
 
 function page(n: number, tag: string, content: string, foot: string): string {
@@ -83,7 +69,7 @@ function cardsFor(l: Lesson): string[] {
   const cards = [page(l.number, "Today", `<h1>${rich(l.title)}</h1><p class="big">${rich(l.teaser)}</p>`, foot)];
   const quiz = quizOf(l);
   if (quiz) {
-    const options = seededShuffle(quiz.options, `card-${l.number}`);
+    const options = quizOptions(l, quiz);
     const letter = (i: number) => "ABCD"[i];
     const list = options.map((o, i) => `<div class="opt"><b>${letter(i)}.</b> ${rich(o.text)}</div>`).join("");
     cards.push(page(l.number, "Quiz: what is your answer?", `<p class="big">${rich(quiz.prompt)}</p>${list}`, foot));

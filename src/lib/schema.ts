@@ -6,7 +6,7 @@ import { z } from "zod";
 
 const text = z.string().min(1);
 
-export const WIDGETS = ["place-chart", "sandhi-demo", "reveal-cards", "word-by-word", "number-game"] as const;
+export const WIDGETS = ["place-chart", "sandhi-demo", "reveal-cards", "word-by-word", "number-game", "chat", "riddle", "memory"] as const;
 export const RHYTHMS = ["new", "recognize", "build", "review", "culture", "challenge"] as const;
 
 const callout = z.object({
@@ -53,6 +53,22 @@ const wordSentence = z.object({
     .optional(),
 });
 
+/** One line said to the learner, with the replies to choose from (widget: "chat"). */
+const chatTurn = z.object({
+  from: text,
+  says: text,
+  english: text,
+  replies: z.array(z.object({ text, correct: z.boolean(), why: text })).min(2),
+});
+
+/** "What am I?": clues appear one at a time (widget: "riddle"). `answer` is one of `options`. */
+const riddle = z.object({
+  clues: z.array(text).min(2),
+  options: z.array(text).min(3),
+  answer: text,
+  why: text,
+});
+
 const demoStep = z.object({
   kind: z.literal("demo"),
   id: text,
@@ -64,6 +80,12 @@ const demoStep = z.object({
   cards: z.array(revealCard).optional(),
   /** Required when widget is "word-by-word". */
   sentences: z.array(wordSentence).optional(),
+  /** Required when widget is "chat". */
+  turns: z.array(chatTurn).optional(),
+  /** Required when widget is "riddle". */
+  riddles: z.array(riddle).optional(),
+  /** Required when widget is "memory": each pair is two cards that belong together. */
+  pairs: z.array(z.tuple([text, text])).optional(),
 });
 
 const exerciseBase = {
@@ -154,6 +176,8 @@ export type ExplainStep = z.infer<typeof explainStep>;
 export type DemoStep = z.infer<typeof demoStep>;
 export type RevealCard = z.infer<typeof revealCard>;
 export type WordSentence = z.infer<typeof wordSentence>;
+export type ChatTurn = z.infer<typeof chatTurn>;
+export type Riddle = z.infer<typeof riddle>;
 export type ChoiceStep = z.infer<typeof choiceStep>;
 export type TilesStep = z.infer<typeof tilesStep>;
 export type MatchStep = z.infer<typeof matchStep>;

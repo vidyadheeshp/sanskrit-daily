@@ -61,6 +61,27 @@ describe.each([...lessons, ...drafts].map((l) => [l.title, l] as const))("lesson
     }
   });
 
+  it("gives chat, riddle and memory demos solvable content", () => {
+    for (const s of lesson.steps) {
+      if (s.kind !== "demo") continue;
+      if (s.widget === "chat") {
+        expect(s.turns?.length, `step ${s.id}`).toBeGreaterThanOrEqual(s.requiredInteractions);
+        for (const turn of s.turns!) {
+          expect(turn.replies.filter((r) => r.correct), `step ${s.id}`).toHaveLength(1);
+          expect(new Set(turn.replies.map((r) => r.text)).size).toBe(turn.replies.length);
+        }
+      }
+      if (s.widget === "riddle") {
+        expect(s.riddles?.length, `step ${s.id}`).toBeGreaterThanOrEqual(s.requiredInteractions);
+        for (const r of s.riddles!) {
+          expect(r.options, `step ${s.id}`).toContain(r.answer);
+          expect(new Set(r.options).size).toBe(r.options.length);
+        }
+      }
+      if (s.widget === "memory") expect(s.pairs?.length, `step ${s.id}`).toBe(s.requiredInteractions);
+    }
+  });
+
   it("gives word-by-word demos valid sentences", () => {
     for (const s of lesson.steps) {
       if (s.kind === "demo" && s.widget === "word-by-word") {

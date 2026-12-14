@@ -102,6 +102,15 @@ async function autoplay(lesson: Lesson) {
         for (let i = 0; i < step.requiredInteractions * 4 && cont().disabled; i++) {
           await clickEl(document.querySelector<HTMLButtonElement>(".num-opt:not([disabled])")!);
         }
+      } else if (step.widget === "chat" || step.widget === "riddle") {
+        // As above: keep trying replies (and move to the next riddle) until Continue unlocks.
+        for (let i = 0; i < 40 && cont().disabled; i++) {
+          await clickEl(document.querySelector<HTMLButtonElement>(".riddle-next, .chat-opt:not([disabled]), .riddle-opt:not([disabled])")!);
+        }
+      } else if (step.widget === "memory") {
+        for (let i = 0; i < step.requiredInteractions; i++) {
+          for (const c of Array.from(document.querySelectorAll<HTMLButtonElement>(`.mem-card[data-pair="${i}"]`))) await clickEl(c);
+        }
       } else if (step.widget === "word-by-word") {
         for (const t of Array.from(document.querySelectorAll<HTMLButtonElement>(".wbw-tile"))) await clickEl(t);
       } else {

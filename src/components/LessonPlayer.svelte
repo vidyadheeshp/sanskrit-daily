@@ -18,6 +18,12 @@
   let index = $state(0);
   let done = $state<Record<string, boolean>>({});
   let finished = $state(false);
+  /** step id → right on the first try. Only the first answer counts, even after going back. */
+  let firstTries = $state<Record<string, boolean>>({});
+  const score = $derived({
+    right: Object.values(firstTries).filter(Boolean).length,
+    total: Object.keys(firstTries).length,
+  });
   let buildsDismissed = $state(false);
   /** The first earlier lesson this learner hasn't done: lets us say "this builds on earlier lessons". */
   const firstMissing = $derived(
@@ -72,6 +78,9 @@
     <h1 id="done-h">{t("done.title")}</h1>
     <p>{t("done.body")}</p>
     <div class="rule-box"><Rich text={recap.rule} /></div>
+    {#if score.total > 0}
+      <p style="margin: 0"><Msg k="week.result.score" p={score} /></p>
+    {/if}
     <p class="muted">
       <Msg k={app.daysPractised === 1 ? "done.practised.one" : "done.practised.many"} p={{ n: app.daysPractised }} />
     </p>
@@ -90,7 +99,7 @@
     <p class="muted" style="margin: 0">{t("reminder.body")}</p>
     <ReminderLinks />
     <h2 style="margin-top: 0.5rem">{t("done.share")}</h2>
-    <ShareButton {lesson} />
+    <ShareButton {lesson} {score} />
   </section>
 {:else}
   <header class="stack" style="margin-bottom: 1rem">
@@ -132,7 +141,10 @@
       {:else if step.kind === "demo"}
         <DemoStepView {step} onDone={() => (done[step.id] = true)} />
       {:else if step.kind === "exercise"}
-        <ExerciseStepView {step} showHint={step.guided === true} onDone={() => (done[step.id] = true)} />
+        <ExerciseStepView {step} showHint={step.guided === true} onDone={(firstTry) => {
+          done[step.id] = true;
+          firstTries[step.id] ??= firstTry;
+        }} />
       {:else}
         <RecapStepView {step} />
       {/if}

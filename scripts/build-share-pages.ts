@@ -7,7 +7,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { publishThrough } from "../src/lib/schedule";
-import { basePath, esc, linkedinPost, loadLessons, readSchedule, root, siteUrl, todayUTC, whatsappPost } from "./lib";
+import { basePath, esc, linkedinPost, loadLessons, puzzlePosts, readSchedule, root, siteUrl, todayUTC, whatsappPost } from "./lib";
 
 const dist = join(root, "dist");
 const schedule = readSchedule();
@@ -82,6 +82,7 @@ if (site) {
       url,
       whatsapp: whatsappPost(l, url, `${site}d/1/`),
       linkedin: linkedinPost(l, url, `${site}d/1/`),
+      ...puzzlePosts(l, url),
     };
   });
   writeFileSync(join(dist, "daily-posts.json"), JSON.stringify({ launchDate: schedule.launchDate, posts }));

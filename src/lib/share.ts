@@ -9,6 +9,13 @@ export function shareUrl(n: number, origin: string, base: string): string {
   }
 }
 
-export function shareText(lesson: { number: number; teaser: string }, url: string): string {
-  return `Sanskrit Daily #${lesson.number} — ${lesson.teaser}\n${url}`;
+type Score = { right: number; total: number };
+
+/** The teaser, plus the learner's own result when there is one. */
+export function shareMessage(lesson: { teaser: string }, score?: Score): string {
+  return score?.total ? `${lesson.teaser}\nI got ${score.right} of ${score.total} right on the first try.` : lesson.teaser;
+}
+
+export function shareText(lesson: { number: number; teaser: string }, url: string, score?: Score): string {
+  return `Sanskrit Daily #${lesson.number} — ${shareMessage(lesson, score)}\n${url}`;
 }

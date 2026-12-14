@@ -1,5 +1,6 @@
 /**
- * Emails you today's ready-to-paste WhatsApp channel post, with flashcards attached, at about 6:30 AM IST.
+ * Emails you today's ready-to-paste WhatsApp channel posts (morning lesson and puzzle, evening answer),
+ * with flashcards attached, at about 6:30 AM IST.
  *
  * Runs in Google Apps Script (script.google.com) under your own Google account, and sends the mail to that
  * same account, so no address, password or secret is stored in this repository.
@@ -48,7 +49,7 @@ function sendTodaysPost() {
 
     var cards = fetchCards(post);
     var cardNote = cards.files.length
-      ? "FLASHCARDS: " + cards.files.length + " attached (1 hook, 2 quiz, 3 answer). Post the answer later in the day."
+      ? "FLASHCARDS: " + cards.files.length + " attached (1 hook, 2 quiz, 3 answer). Post 1 and 2 in the morning, 3 in the evening."
       : "FLASHCARDS: none attached today. " + cards.problem;
     var reviewNote = post.reviewed === false ? "CHECK FIRST: this lesson is not yet marked as reviewed. Read the cards before posting." : "";
 
@@ -60,9 +61,14 @@ function sendTodaysPost() {
         cardNote,
         reviewNote,
         "",
-        "WHATSAPP CHANNEL (copy everything between the lines)",
+        "1. MORNING: post now (copy everything between the lines)",
         "----------",
-        post.whatsapp,
+        post.question ? post.whatsapp + "\n\n" + post.question : post.whatsapp,
+        "----------",
+        "",
+        "2. EVENING: post the answer (keep this mail)",
+        "----------",
+        post.answer || "No puzzle for this lesson.",
         "----------",
         "",
         "LINKEDIN (optional)",

@@ -43,6 +43,8 @@ export type ScriptSetting = "dev" | "iast" | "both";
 export function toPlain(src: string, script: ScriptSetting = "both"): string {
   return parseInline(src)
     .map((tok) => {
+      // Bold and italic text may itself hold {देवनागरी|IAST}.
+      if (tok.t === "b" || tok.t === "i") return toPlain(tok.text, script);
       if (tok.t !== "sk") return tok.text;
       if (script === "dev") return tok.dev;
       if (script === "iast") return tok.iast;

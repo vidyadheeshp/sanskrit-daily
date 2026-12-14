@@ -2,6 +2,12 @@
 
 Two ways learners hear about each new lesson. Neither needs a server, an account or any personal data.
 
+## Morning puzzle, evening answer
+
+The morning mail has two blocks: **MORNING** (the lesson post with a puzzle) and **EVENING** (the answer). Post the
+first when the mail arrives and the second in the evening, with flashcard 3. After a change to
+`apps-script/daily-post-email.gs`, paste the new script into script.google.com and save.
+
 ## 1. Calendar reminder (automatic for the learner)
 
 A repeating calendar entry at **6:00 AM IST** (the unlock time), shown in the learner's own time zone.

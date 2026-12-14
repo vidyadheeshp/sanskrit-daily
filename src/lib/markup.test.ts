@@ -1,6 +1,12 @@
 import { describe, it, expect } from "vitest";
 import { parseInline, parseMarkup, toPlain } from "./markup";
 
+describe("Sanskrit inside bold", () => {
+  it("is rendered, not left as raw markup", () => {
+    expect(toPlain("**{सीता|sītā}** and *{रामः|rāmaḥ}*", "dev")).toBe("सीता and रामः");
+  });
+});
+
 describe("markup", () => {
   it("parses plain text", () => {
     expect(parseInline("hello")).toEqual([{ t: "text", text: "hello" }]);
