@@ -14,7 +14,7 @@ export const lesson: Lesson = {
   steps: [
     {
       kind: "explain", id: "hook", title: "The teacher walks in",
-      body: "Meet the {शिक्षकः|śikṣakaḥ}, the teacher. Two new actions: **{लिखति|likhati}** writes, and **{वदति|vadati}** speaks. You already know {पठति|paṭhati}, reads.",
+      body: "Meet the {शिक्षकः|śikṣakaḥ}, the teacher. Two new actions: **{लिखति|likhati}** writes, and **{वदति|vadati}** speaks. You already know {पठति|paṭhati}, reads. **{पाठः|pāṭhaḥ}** is a lesson, and **{संस्कृतम्|saṃskṛtam}** is Sanskrit.",
     },
     {
       kind: "demo", id: "class", title: "Answer the teacher", widget: "chat",
@@ -25,6 +25,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहं लिखामि|ahaṃ likhāmi}", correct: true, why: "I am writing." },
             { text: "{अहं लिखति|ahaṃ likhati}", correct: false, why: "With {अहं|ahaṃ} use -मि." },
+            { text: "{मम नाम रामः|mama nāma rāmaḥ}", correct: false, why: "That gives your name, not what you are doing." },
           ],
         },
         {
@@ -32,6 +33,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहं पाठं पठामि|ahaṃ pāṭhaṃ paṭhāmi}", correct: true, why: "I am reading the lesson." },
             { text: "{अहं पाठं खादामि|ahaṃ pāṭhaṃ khādāmi}", correct: false, why: "Please do not eat the lesson!" },
+            { text: "{अहं पाठं पठति|ahaṃ pāṭhaṃ paṭhati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
           ],
         },
         {
@@ -39,6 +41,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{आम्, अहं संस्कृतं वदामि|ām, ahaṃ saṃskṛtaṃ vadāmi}", correct: true, why: "Yes, I speak Sanskrit. And you just did!" },
             { text: "{आम्, अहं संस्कृतं पश्यामि|ām, ahaṃ saṃskṛtaṃ paśyāmi}", correct: false, why: "That says you see Sanskrit." },
+            { text: "{आम्, भवान् संस्कृतं वदति|ām, bhavān saṃskṛtaṃ vadati}", correct: false, why: "That says “you speak”. Talk about yourself with {अहं|ahaṃ}." },
           ],
         },
       ],
