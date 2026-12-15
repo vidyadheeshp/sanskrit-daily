@@ -4,7 +4,7 @@ export const lesson: Lesson = {
   number: 31,
   title: "On the way to school",
   concept: "daily-routine",
-  teaser: "🐘 Something big is standing on the road. Solve the riddles: what do Sītā and Rāma see?",
+  teaser: "👀 Something big is standing on the road. Solve the riddles: what do Sītā and Rāma see?",
   rhythm: "challenge",
   minutes: 6,
   prerequisites: [6, 18, 30],
@@ -44,7 +44,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-dog", type: "choice", guided: true,
       prompt: "🐕 Which word is a dog?",
-      hint: "It is not the elephant, the tree or the cat.",
+      hint: "It was one of the wrong answers in the riddles.",
       options: [
         { text: "{शुनकः|śunakaḥ}", correct: true, why: "Yes: dog." },
         { text: "{गजः|gajaḥ}", correct: false, why: "That is the elephant 🐘." },
