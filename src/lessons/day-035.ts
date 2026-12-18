@@ -6,7 +6,7 @@ export const lesson: Lesson = {
   concept: "review-week-5",
   teaser: "☀️ → 🌙 Put Sītā’s whole day back in order, then solve one last riddle.",
   rhythm: "review",
-  minutes: 7,
+  minutes: 8,
   prerequisites: [29, 30, 31, 32, 33, 34],
   credits: ["Draft written with Claude; awaiting review"],
   reviewed: false,
@@ -26,6 +26,36 @@ export const lesson: Lesson = {
         ["✍️", "{लिखामि|likhāmi}"],
         ["⚽", "{क्रीडामि|krīḍāmi}"],
         ["🏠", "{आगच्छामि|āgacchāmi}"],
+      ],
+    },
+    {
+      kind: "demo", id: "chat", title: "Sītā’s day in three lines", widget: "chat",
+      prompt: "You are Sītā. Choose your reply.", requiredInteractions: 3,
+      turns: [
+        {
+          from: "Rāma", says: "{सुप्रभातम्|suprabhātam}!", english: "Good morning!",
+          replies: [
+            { text: "{सुप्रभातम्|suprabhātam}!", correct: true, why: "Good morning to you too." },
+            { text: "{शुभरात्रिः|śubharātriḥ}!", correct: false, why: "That is good night." },
+            { text: "{धन्यवादाः|dhanyavādāḥ}!", correct: false, why: "That is thank you." },
+          ],
+        },
+        {
+          from: "Rāma", says: "{भवती किं खादति|bhavatī kiṃ khādati}?", english: "What are you eating?",
+          replies: [
+            { text: "{अहं फलं खादामि|ahaṃ phalaṃ khādāmi}", correct: true, why: "I am eating fruit." },
+            { text: "{अहं फलं खादति|ahaṃ phalaṃ khādati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
+            { text: "{अहं फलं पिबामि|ahaṃ phalaṃ pibāmi}", correct: false, why: "You would be drinking the fruit!" },
+          ],
+        },
+        {
+          from: "Rāma", says: "{भवती कुत्र गच्छति|bhavatī kutra gacchati}?", english: "Where are you going?",
+          replies: [
+            { text: "{अहं विद्यालयं गच्छामि|ahaṃ vidyālayaṃ gacchāmi}", correct: true, why: "I am going to school." },
+            { text: "{अहं विद्यालयं गच्छति|ahaṃ vidyālayaṃ gacchati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
+            { text: "{भवती विद्यालयं गच्छति|bhavatī vidyālayaṃ gacchati}", correct: false, why: "That says “you go”. Talk about yourself with {अहं|ahaṃ}." },
+          ],
+        },
       ],
     },
     {
@@ -51,7 +81,7 @@ export const lesson: Lesson = {
     },
     {
       kind: "exercise", id: "q-odd", type: "choice", reviewItem: true,
-      prompt: "🤔 Odd one out: three are animals or things you see. Which is an action?",
+      prompt: "🤔 Three of these are things you can see. Which one is an action?",
       options: [
         { text: "{हसति|hasati}", correct: true, why: "Yes: laughs." },
         { text: "{गजः|gajaḥ}", correct: false, why: "An elephant." },
@@ -65,6 +95,11 @@ export const lesson: Lesson = {
       tiles: ["{उत्तिष्ठामि|uttiṣṭhāmi}", "{खादामि|khādāmi}", "{आगच्छामि|āgacchāmi}", "{हसामि|hasāmi}"],
       answer: ["{उत्तिष्ठामि|uttiṣṭhāmi}", "{खादामि|khādāmi}", "{आगच्छामि|āgacchāmi}"],
       why: "Morning, breakfast, then home.",
+    },
+    {
+      kind: "exercise", id: "q-more", type: "match", reviewItem: true,
+      prompt: "Match each word with its meaning.",
+      pairs: [["{दुग्धम्|dugdham}", "milk"], ["{मित्रम्|mitram}", "friend"], ["{वदामि|vadāmi}", "I speak"], ["{धावामि|dhāvāmi}", "I run"], ["{हसामि|hasāmi}", "I laugh"]],
     },
     {
       kind: "exercise", id: "q-greet", type: "match",
