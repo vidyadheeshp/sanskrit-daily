@@ -18,6 +18,7 @@ export const lesson: Lesson = {
         "{गच्छति|gacchati} means goes. Put **आ** (ā) in front and it turns around: **{आगच्छति|āgacchati}**, comes.",
         "**{सायम्|sāyam}** means in the evening.",
       ].join("\n"),
+      callout: { tone: "note", text: "Before a vowel, -ṃ is written -म्: {गृहं गच्छामि|gṛhaṃ gacchāmi}, but {गृहम् आगच्छामि|gṛham āgacchāmi}." },
     },
     {
       kind: "demo", id: "home", title: "At home", widget: "chat",
@@ -28,6 +29,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहं गृहं गच्छामि|ahaṃ gṛhaṃ gacchāmi}", correct: true, why: "I am going home." },
             { text: "{अहं विद्यालयं गच्छामि|ahaṃ vidyālayaṃ gacchāmi}", correct: false, why: "School is over for today!" },
+            { text: "{अहं गृहं गच्छति|ahaṃ gṛhaṃ gacchati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
           ],
         },
         {
@@ -35,6 +37,7 @@ export const lesson: Lesson = {
           replies: [
             { text: "{अहम् आगच्छामि|aham āgacchāmi}", correct: true, why: "I am coming!" },
             { text: "{अहम् आगच्छति|aham āgacchati}", correct: false, why: "With “I” use -मि." },
+            { text: "{मम नाम सीता|mama nāma sītā}", correct: false, why: "That gives your name. Answer that you are coming." },
           ],
         },
         {
@@ -42,14 +45,20 @@ export const lesson: Lesson = {
           replies: [
             { text: "{शुभरात्रिः|śubharātriḥ}!", correct: true, why: "{शुभ|śubha} (good) + {रात्रिः|rātriḥ} (night)." },
             { text: "{सुप्रभातम्|suprabhātam}!", correct: false, why: "That is for the morning." },
+            { text: "{धन्यवादाः|dhanyavādāḥ}!", correct: false, why: "That is thank you. Say good night back." },
           ],
         },
       ],
     },
     {
       kind: "demo", id: "sky", title: "Look up", widget: "riddle",
-      prompt: "Two riddles about the night sky.", requiredInteractions: 2,
+      prompt: "Three riddles about the sky.", requiredInteractions: 3,
       riddles: [
+        {
+          clues: ["I rise in the morning.", "I give light and warmth.", "I am a star, but a very close one."],
+          options: ["☀️ {सूर्यः|sūryaḥ}", "🌙 {चन्द्रः|candraḥ}", "⭐ {तारा|tārā}"],
+          answer: "☀️ {सूर्यः|sūryaḥ}", why: "{सूर्यः|sūryaḥ} is the sun.",
+        },
         {
           clues: ["I come out at night.", "Some nights I am round, some nights thin."],
           options: ["🌙 {चन्द्रः|candraḥ}", "☀️ {सूर्यः|sūryaḥ}", "⭐ {तारा|tārā}"],
