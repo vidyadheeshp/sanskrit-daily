@@ -17,6 +17,7 @@ export const lesson: Lesson = {
       body: [
         "Time to play! **{क्रीडति|krīḍati}** plays, **{धावति|dhāvati}** runs, **{हसति|hasati}** laughs.",
         "Sītā brings a friend: {एतत् मम मित्रम्|etat mama mitram}, “this is my friend”.",
+        "{रामः धावति|rāmaḥ dhāvati}: Rāma runs. {सीता हसति|sītā hasati}: Sītā laughs.",
       ].join("\n"),
     },
     {
@@ -29,6 +30,28 @@ export const lesson: Lesson = {
         ["🤝", "{मित्रम्|mitram}"],
         ["🐕", "{शुनकः|śunakaḥ}"],
         ["🌳", "{वृक्षः|vṛkṣaḥ}"],
+      ],
+    },
+    {
+      kind: "demo", id: "chat", title: "Rāma asks", widget: "chat",
+      prompt: "You are Sītā. Choose your reply.", requiredInteractions: 2,
+      turns: [
+        {
+          from: "Rāma", says: "{भवती किं करोति|bhavatī kiṃ karoti}?", english: "What are you doing?",
+          replies: [
+            { text: "{अहं क्रीडामि|ahaṃ krīḍāmi}", correct: true, why: "I am playing." },
+            { text: "{अहं क्रीडति|ahaṃ krīḍati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
+            { text: "{मम नाम सीता|mama nāma sītā}", correct: false, why: "That gives your name, not what you are doing." },
+          ],
+        },
+        {
+          from: "Rāma", says: "{भवती हसति|bhavatī hasati}?", english: "Are you laughing?",
+          replies: [
+            { text: "{आम्, अहं हसामि|ām, ahaṃ hasāmi}", correct: true, why: "Yes, I am laughing." },
+            { text: "{आम्, अहं हसति|ām, ahaṃ hasati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि." },
+            { text: "{आम्, भवती हसति|ām, bhavatī hasati}", correct: false, why: "That says “you laugh”. Talk about yourself with {अहं|ahaṃ}." },
+          ],
+        },
       ],
     },
     {
