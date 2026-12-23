@@ -86,7 +86,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-match", type: "match",
       prompt: "Match each Sanskrit word with its meaning.",
-      pairs: [["{सः|saḥ}", "he"], ["{सा|sā}", "she"], ["{अहं|ahaṃ}", "I"], ["{भवती|bhavatī}", "you (to a woman)"]],
+      pairs: [["{सः|saḥ}", "he"], ["{सा|sā}", "she"], ["{अहं|ahaṃ}", "I"], ["{तत्|tat}", "that (thing)"]],
     },
     {
       kind: "recap", id: "recap",
