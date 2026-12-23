@@ -60,6 +60,20 @@ Days 1–7 are all conversation; after that the two tracks alternate.
 | 26 | build | Count your body (with the number game) | draft written |
 | 27 | challenge | Body words in everyday words (netradāna, hastākṣara…) | draft written |
 | 28 | review | Week 4 review | draft written |
+| 29 | new | A day with Sītā and Rāma: good morning, getting up (chat) | draft written |
+| 30 | build | Breakfast: khādati, dugdham, annam (memory game) | draft written |
+| 31 | challenge | On the way to school: paśyati, animals and trees (riddles) | draft written |
+| 32 | build | In the classroom: likhati, vadati, pāṭhaḥ (chat) | draft written |
+| 33 | recognize | Playtime: krīḍati, dhāvati, hasati, mitram | draft written |
+| 34 | culture | Evening and good night: āgacchati, śubharātriḥ, moon and stars | draft written |
+| 35 | review | Week 5 review: one whole day | draft written |
+| 36 | new | Who is he? eṣaḥ kaḥ? pitā, bhrātā, putraḥ | draft written |
+| 37 | build | Who is she? eṣā kā? mātā, bhaginī, śikṣikā (riddles) | draft written |
+| 38 | build | He and she: saḥ, sā | draft written |
+| 39 | build | We: vayam, -māḥ verbs | draft written |
+| 40 | recognize | Family game day | draft written |
+| 41 | culture | Mother tongue, motherland: mātṛ-, pitṛ- in compounds | draft written |
+| 42 | review | Week 6 review: my family | draft written |
 
 > The separate voiced/unvoiced lesson is dropped for now (no audio is planned).
 
