@@ -4,7 +4,7 @@ export const lesson: Lesson = {
   number: 40,
   title: "Family game day",
   concept: "family",
-  teaser: "👨 👩 🧑 👧 Match, guess and rebuild the family. How many can you name without looking back?",
+  teaser: "👨 👩 👨‍🦱 👧 Match, guess and rebuild the family. How many can you name without looking back?",
   rhythm: "recognize",
   minutes: 6,
   prerequisites: [36, 37, 38],
@@ -22,7 +22,7 @@ export const lesson: Lesson = {
       pairs: [
         ["👨", "{पिता|pitā}"],
         ["👩", "{माता|mātā}"],
-        ["🧑", "{भ्राता|bhrātā}"],
+        ["👨‍🦱", "{भ्राता|bhrātā}"],
         ["👧", "{भगिनी|bhaginī}"],
         ["👦", "{पुत्रः|putraḥ}"],
         ["👩‍🏫", "{शिक्षिका|śikṣikā}"],
@@ -34,20 +34,20 @@ export const lesson: Lesson = {
       riddles: [
         {
           clues: ["I am a man.", "I go to work every day.", "You are my child."],
-          options: ["👨 {पिता|pitā}", "🧑 {भ्राता|bhrātā}", "👦 {पुत्रः|putraḥ}"],
+          options: ["👨 {पिता|pitā}", "👨‍🦱 {भ्राता|bhrātā}", "👦 {पुत्रः|putraḥ}"],
           answer: "👨 {पिता|pitā}", why: "{पिता|pitā} is the father.",
         },
         {
           clues: ["I am a boy.", "You are my parents’ child, and so am I.", "We share toys."],
-          options: ["🧑 {भ्राता|bhrātā}", "👨 {पिता|pitā}", "👧 {भगिनी|bhaginī}"],
-          answer: "🧑 {भ्राता|bhrātā}", why: "{भ्राता|bhrātā} is the brother.",
+          options: ["👨‍🦱 {भ्राता|bhrātā}", "👨 {पिता|pitā}", "👧 {भगिनी|bhaginī}"],
+          answer: "👨‍🦱 {भ्राता|bhrātā}", why: "{भ्राता|bhrātā} is the brother.",
         },
       ],
     },
     {
       kind: "exercise", id: "q-mother", type: "choice", guided: true,
       prompt: "👩 Which word is “mother”?",
-      hint: "It sounds like “Ma”, and it ends in -ā.",
+      hint: "It sounds like “Ma”: Mum, Mama.",
       options: [
         { text: "{माता|mātā}", correct: true, why: "Yes: mother." },
         { text: "{पिता|pitā}", correct: false, why: "That is father." },
