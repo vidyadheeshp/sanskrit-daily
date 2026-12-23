@@ -11,7 +11,7 @@ export const lesson: Lesson = {
   credits: ["Draft written with Claude; awaiting review"],
   reviewed: false,
   sources: [
-    "एषा (this, feminine), का (who, feminine), माता, भगिनी, शिक्षिका. Words are written apart; in running text the visarga of एषः does not appear with एषा. A reviewer should check",
+    "एषा (this, feminine), का (who, feminine), माता, भगिनी, शिक्षिका. Words are written apart without sandhi. Unlike एषः and कः, the feminine एषा and का have no visarga to drop. A reviewer should check",
   ],
   steps: [
     {
@@ -33,6 +33,28 @@ export const lesson: Lesson = {
         { word: "👧 {भगिनी|bhaginī}", parts: [{ text: "{एषा|eṣā}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{भगिनी|bhaginī}", meaning: "sister" }], meaning: "This is my sister.", use: "A girl: so {एषा|eṣā}." },
         { word: "👩‍🏫 {शिक्षिका|śikṣikā}", parts: [{ text: "{एषा|eṣā}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{शिक्षिका|śikṣikā}", meaning: "woman teacher" }], meaning: "This is my teacher.", use: "{शिक्षकः|śikṣakaḥ} is a man, {शिक्षिका|śikṣikā} a woman." },
         { word: "🙋‍♀️ {सीता|sītā}", parts: [{ text: "{एषा|eṣā}", meaning: "this" }, { text: "{सीता|sītā}", meaning: "Sītā" }], meaning: "This is Sītā.", use: "A name needs no {मम|mama}." },
+      ],
+    },
+    {
+      kind: "demo", id: "photo", title: "Look at the photos", widget: "chat",
+      prompt: "You are Sītā. Rāma points at photos and asks.", requiredInteractions: 2,
+      turns: [
+        {
+          from: "Rāma", says: "{एषा का|eṣā kā}? (a photo of your sister)", english: "Who is this?",
+          replies: [
+            { text: "{एषा मम भगिनी|eṣā mama bhaginī}", correct: true, why: "This is my sister." },
+            { text: "{एषः मम भगिनी|eṣaḥ mama bhaginī}", correct: false, why: "{एषः|eṣaḥ} is for a man. For a woman use {एषा|eṣā}." },
+            { text: "{एषा किम्|eṣā kim}", correct: false, why: "{किम्|kim} asks about things. For a woman, ask {का|kā}." },
+          ],
+        },
+        {
+          from: "Rāma", says: "{एषा का|eṣā kā}? (a photo of your teacher)", english: "Who is this?",
+          replies: [
+            { text: "{एषा मम शिक्षिका|eṣā mama śikṣikā}", correct: true, why: "This is my teacher." },
+            { text: "{एषा मम माता|eṣā mama mātā}", correct: false, why: "That says “my mother”." },
+            { text: "{मम नाम शिक्षिका|mama nāma śikṣikā}", correct: false, why: "That says “my name is teacher”." },
+          ],
+        },
       ],
     },
     {
