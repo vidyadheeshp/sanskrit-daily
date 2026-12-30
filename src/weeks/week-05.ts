@@ -14,9 +14,9 @@ export const week: Week = {
     {
       kind: "exercise", id: "q-morning", type: "choice", prompt: "Rāma says {सुप्रभातं सीते|suprabhātaṃ sīte}. What time is it?",
       options: [
-        { text: "☀️ morning", correct: true, why: "Yes: suprabhātam is good morning." },
-        { text: "🌙 night", correct: false, why: "At night you would say śubharātriḥ." },
-        { text: "🌇 evening", correct: false, why: "Evening is sāyam." },
+        { text: "☀️ morning", correct: true, why: "Yes: {सुप्रभातम्|suprabhātam} is good morning." },
+        { text: "🌙 night", correct: false, why: "At night you would say {शुभरात्रिः|śubharātriḥ}." },
+        { text: "🌇 evening", correct: false, why: "Evening is {सायम्|sāyam}." },
       ],
     },
     {
@@ -44,7 +44,7 @@ export const week: Week = {
     {
       kind: "exercise", id: "q-friend", type: "choice", prompt: "🤝 What does {एतत् मम मित्रम्|etat mama mitram} mean?",
       options: [
-        { text: "This is my friend.", correct: true, why: "Yes: mitram is friend." },
+        { text: "This is my friend.", correct: true, why: "Yes: {मित्रम्|mitram} is friend." },
         { text: "Where is my friend?", correct: false, why: "That would use kutra." },
         { text: "That is my book.", correct: false, why: "That would use tat and pustakam." },
       ],
@@ -64,6 +64,7 @@ export const week: Week = {
       options: [
         { text: "{शुभरात्रिः|śubharātriḥ}", correct: true, why: "Yes: good night." },
         { text: "{स्वागतम्|svāgatam}", correct: false, why: "That is welcome." },
+        { text: "{सुप्रभातम्|suprabhātam}", correct: false, why: "That is good morning, the first word of the day." },
       ],
     },
   ],
