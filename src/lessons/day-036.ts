@@ -4,7 +4,7 @@ export const lesson: Lesson = {
   number: 36,
   title: "Who is he? एषः कः?",
   concept: "family",
-  teaser: "👨 🧑 👦 You know how to ask about things. What do you ask when you point at a person?",
+  teaser: "👨 👨‍🦱 👦 You know how to ask about things. What do you ask when you point at a person?",
   rhythm: "new",
   minutes: 6,
   prerequisites: [15, 29],
@@ -30,7 +30,7 @@ export const lesson: Lesson = {
       prompt: "Tap each person to see the sentence.", requiredInteractions: 4,
       cards: [
         { word: "👨 {पिता|pitā}", parts: [{ text: "{एषः|eṣaḥ}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{पिता|pitā}", meaning: "father" }], meaning: "This is my father.", use: "Said while pointing at a photo." },
-        { word: "🧑 {भ्राता|bhrātā}", parts: [{ text: "{एषः|eṣaḥ}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{भ्राता|bhrātā}", meaning: "brother" }], meaning: "This is my brother.", use: "A man: so {एषः|eṣaḥ}." },
+        { word: "👨‍🦱 {भ्राता|bhrātā}", parts: [{ text: "{एषः|eṣaḥ}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{भ्राता|bhrātā}", meaning: "brother" }], meaning: "This is my brother.", use: "A man: so {एषः|eṣaḥ}." },
         { word: "👦 {पुत्रः|putraḥ}", parts: [{ text: "{एषः|eṣaḥ}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{पुत्रः|putraḥ}", meaning: "son" }], meaning: "This is my son.", use: "A boy: so {एषः|eṣaḥ}." },
         { word: "🧑‍🏫 {शिक्षकः|śikṣakaḥ}", parts: [{ text: "{एषः|eṣaḥ}", meaning: "this" }, { text: "{मम|mama}", meaning: "my" }, { text: "{शिक्षकः|śikṣakaḥ}", meaning: "teacher" }], meaning: "This is my teacher.", use: "You met this word last week." },
       ],
@@ -69,7 +69,7 @@ export const lesson: Lesson = {
     },
     {
       kind: "exercise", id: "q-answer", type: "choice", reviewItem: true,
-      prompt: "🧑 Someone asks {एषः कः|eṣaḥ kaḥ}? You point at your brother. What do you answer?",
+      prompt: "👨‍🦱 Someone asks {एषः कः|eṣaḥ kaḥ}? You point at your brother. What do you answer?",
       options: [
         { text: "{एषः मम भ्राता|eṣaḥ mama bhrātā}", correct: true, why: "Yes: this is my brother." },
         { text: "{एषः मम पिता|eṣaḥ mama pitā}", correct: false, why: "That says father." },
@@ -86,7 +86,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-match", type: "match",
       prompt: "Match each picture with its word.",
-      pairs: [["👨", "{पिता|pitā}"], ["🧑", "{भ्राता|bhrātā}"], ["👦", "{पुत्रः|putraḥ}"], ["🧑‍🏫", "{शिक्षकः|śikṣakaḥ}"]],
+      pairs: [["👨", "{पिता|pitā}"], ["👨‍🦱", "{भ्राता|bhrātā}"], ["👦", "{पुत्रः|putraḥ}"], ["🧑‍🏫", "{शिक्षकः|śikṣakaḥ}"]],
     },
     {
       kind: "recap", id: "recap",

@@ -87,7 +87,7 @@ export const lesson: Lesson = {
     {
       kind: "exercise", id: "q-match", type: "match",
       prompt: "Match each picture with its word.",
-      pairs: [["👨", "{पिता|pitā}"], ["👩", "{माता|mātā}"], ["🧑", "{भ्राता|bhrātā}"], ["👧", "{भगिनी|bhaginī}"], ["👦", "{पुत्रः|putraḥ}"]],
+      pairs: [["👨", "{पिता|pitā}"], ["👩", "{माता|mātā}"], ["👨‍🦱", "{भ्राता|bhrātā}"], ["👧", "{भगिनी|bhaginī}"], ["👦", "{पुत्रः|putraḥ}"]],
     },
     {
       kind: "recap", id: "recap",
