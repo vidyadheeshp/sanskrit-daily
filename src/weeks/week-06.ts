@@ -22,7 +22,7 @@ export const week: Week = {
     },
     {
       kind: "exercise", id: "q-family", type: "match", prompt: "Match each picture with its word.",
-      pairs: [["👨", "{पिता|pitā}"], ["👩", "{माता|mātā}"], ["🧑", "{भ्राता|bhrātā}"], ["👧", "{भगिनी|bhaginī}"]],
+      pairs: [["👨", "{पिता|pitā}"], ["👩", "{माता|mātā}"], ["👨‍🦱", "{भ्राता|bhrātā}"], ["👧", "{भगिनी|bhaginī}"]],
     },
     {
       kind: "exercise", id: "q-son", type: "tiles", prompt: "Say “This is my son.”",
