@@ -17,6 +17,7 @@ export const lesson: Lesson = {
       body: [
         "{भवान् कुत्र गच्छति|bhavān kutra gacchati}? means **“Where are you going?”** To a woman: {भवती कुत्र गच्छति|bhavatī kutra gacchati}?",
         "To answer, use the pattern from week 1: {अहं|ahaṃ} + the place with **-ṃ** + {गच्छामि|gacchāmi}.",
+        "The place changes a little: {गृहम्|gṛham} → {गृहं|gṛhaṃ}, {विद्यालयः|vidyālayaḥ} → {विद्यालयं|vidyālayaṃ}.",
       ].join("\n"),
     },
     {
@@ -29,9 +30,31 @@ export const lesson: Lesson = {
       ],
     },
     {
+      kind: "demo", id: "chat", title: "On the road", widget: "chat",
+      prompt: "A neighbour asks where you are going. Answer.", requiredInteractions: 2,
+      turns: [
+        {
+          from: "Neighbour", says: "{भवान् कुत्र गच्छति|bhavān kutra gacchati}?", english: "Where are you going?",
+          replies: [
+            { text: "{अहं विद्यालयं गच्छामि|ahaṃ vidyālayaṃ gacchāmi}", correct: true, why: "I am going to school." },
+            { text: "{अहं विद्यालयं गच्छति|ahaṃ vidyālayaṃ gacchati}", correct: false, why: "With {अहं|ahaṃ} the verb ends in -मि, not -ति." },
+            { text: "{भवान् विद्यालयं गच्छामि|bhavān vidyālayaṃ gacchāmi}", correct: false, why: "{भवान्|bhavān} is “you”. You are speaking about yourself." },
+          ],
+        },
+        {
+          from: "Neighbour", says: "{भवान् कुत्र गच्छति|bhavān kutra gacchati}? (later in the day)", english: "Where are you going now?",
+          replies: [
+            { text: "{अहं देवालयं गच्छामि|ahaṃ devālayaṃ gacchāmi}", correct: true, why: "I am going to the temple." },
+            { text: "{अहं देवालयः गच्छामि|ahaṃ devālayaḥ gacchāmi}", correct: false, why: "The place needs -ṃ: {देवालयं|devālayaṃ}." },
+            { text: "{कुत्र देवालयं गच्छामि|kutra devālayaṃ gacchāmi}", correct: false, why: "{कुत्र|kutra} asks “where”. It is for the question, not the answer." },
+          ],
+        },
+      ],
+    },
+    {
       kind: "exercise", id: "q-ask", type: "tiles", guided: true,
       prompt: "Ask a man “Where are you going?”",
-      hint: "you + where + go. With “you”, the verb ends in -ti.",
+      hint: "you + where + go. With “you”, the verb ends in -ति.",
       tiles: ["{भवान्|bhavān}", "{कुत्र|kutra}", "{गच्छति|gacchati}", "{गच्छामि|gacchāmi}", "{किं|kiṃ}"],
       answer: ["{भवान्|bhavān}", "{कुत्र|kutra}", "{गच्छति|gacchati}"],
       why: "bhavān kutra gacchati.",
