@@ -26,19 +26,19 @@ export const week: Week = {
     },
     {
       kind: "exercise", id: "q-body", type: "match", prompt: "Match each picture with its word.",
-      pairs: [["🙆", "{शिरः|śiraḥ}"], ["💪", "{बाहुः|bāhuḥ}"], ["✋", "{हस्तः|hastaḥ}"], ["❤️", "{हृदयम्|hṛdayam}"], ["🦶", "{पादः|pādaḥ}"]],
+      pairs: [["👤", "{शिरः|śiraḥ}"], ["💪", "{बाहुः|bāhuḥ}"], ["✋", "{हस्तः|hastaḥ}"], ["❤️", "{हृदयम्|hṛdayam}"], ["🦶", "{पादः|pādaḥ}"]],
     },
     {
       kind: "exercise", id: "q-my", type: "tiles", prompt: "Say “my heart”.",
       tiles: ["{मम|mama}", "{हृदयम्|hṛdayam}", "{हस्तः|hastaḥ}", "{अत्र|atra}"],
       answer: ["{मम|mama}", "{हृदयम्|hṛdayam}"],
-      why: "mama (my) + hṛdayam (heart).",
+      why: "{मम|mama} (my) + {हृदयम्|hṛdayam} (heart).",
     },
     {
       kind: "exercise", id: "q-lip", type: "choice", prompt: "The {प|pa} row is called {ओष्ठ्य|oṣṭhya}. Which body part is it named after?",
       options: [
-        { text: "👄 {ओष्ठः|oṣṭhaḥ}, the lip", correct: true, why: "Yes: oṣṭha + ya, “of the lips”." },
-        { text: "🦷 {दन्तः|dantaḥ}, the tooth", correct: false, why: "The tooth gives dantya, the ta row." },
+        { text: "{ओष्ठः|oṣṭhaḥ}, the lip", correct: true, why: "Yes: oṣṭha + ya, “of the lips”." },
+        { text: "{दन्तः|dantaḥ}, the tooth", correct: false, why: "The tooth gives dantya, the ta row." },
         { text: "{तालु|tālu}, the palate", correct: false, why: "The palate gives tālavya, the ca row." },
       ],
     },
@@ -49,8 +49,8 @@ export const week: Week = {
     {
       kind: "exercise", id: "q-dentist", type: "choice", prompt: "What is a {दन्तवैद्यः|dantavaidyaḥ}?",
       options: [
-        { text: "a dentist", correct: true, why: "Yes: danta (tooth) + vaidya (doctor)." },
-        { text: "an eye doctor", correct: false, why: "That would start with netra." },
+        { text: "a dentist", correct: true, why: "Yes: {दन्त|danta} (tooth) + vaidya (doctor)." },
+        { text: "an eye doctor", correct: false, why: "That would start with {नेत्र|netra}." },
         { text: "a signature", correct: false, why: "That is {हस्ताक्षरम्|hastākṣaram}." },
       ],
     },
