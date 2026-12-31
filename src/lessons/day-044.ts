@@ -22,7 +22,7 @@ export const lesson: Lesson = {
       ].join("\n"),
       callout: {
         tone: "caution",
-        text: "{विक्रेता|vikretā} ends in -ā like {माता|mātā}, but it is a man: the shopkeeper. The ending is a clue, not a rule. Also: {फलम्|phalam} is written with -म् before a vowel ({फलम् इच्छामि|phalam icchāmi}) and with a dot before a consonant ({फलं पश्यामि|phalaṃ paśyāmi}).",
+        text: "{विक्रेता|vikretā} ends in -ā like {माता|mātā}, but it is a man: the shopkeeper. The ending is a clue, not a rule.",
       },
     },
     {
