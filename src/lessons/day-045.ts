@@ -69,7 +69,7 @@ export const lesson: Lesson = {
         },
         {
           clues: ["I grow on a tree.", "I am green.", "The wind makes me dance."],
-          options: ["{हरितं पत्रम्|haritaṃ patram}", "{रक्तं पत्रम्|raktaṃ patram}", "{हरितं फलम्|haritaṃ phalam}"],
+          options: ["{हरितं पत्रम्|haritaṃ patram}", "{रक्तं पत्रम्|raktaṃ patram}", "{रक्तं फलम्|raktaṃ phalam}"],
           answer: "{हरितं पत्रम्|haritaṃ patram}", why: "A green leaf.",
         },
       ],
