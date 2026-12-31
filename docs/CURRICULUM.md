@@ -74,6 +74,7 @@ Days 1–7 are all conversation; after that the two tracks alternate.
 | 40 | recognize | Family game day | draft written |
 | 41 | culture | Mother tongue, motherland: mātṛ-, pitṛ- in compounds | draft written |
 | 42 | review | Week 6 review: my family | draft written |
+| 43 | new | Let's go to town: उद्यानम्, आपणः, नदी, पुस्तकालयः | draft written |
 
 > The separate voiced/unvoiced lesson is dropped for now (no audio is planned).
 
