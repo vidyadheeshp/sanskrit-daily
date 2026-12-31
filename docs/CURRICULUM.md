@@ -75,6 +75,12 @@ Days 1–7 are all conversation; after that the two tracks alternate.
 | 41 | culture | Mother tongue, motherland: mātṛ-, pitṛ- in compounds | draft written |
 | 42 | review | Week 6 review: my family | draft written |
 | 43 | new | Let's go to town: उद्यानम्, आपणः, नदी, पुस्तकालयः | draft written |
+| 44 | build | At the shop: इच्छामि, विक्रेता | draft written |
+| 45 | new | Colours of the town: रक्तम्, पीतम्, नीलम्, हरितम्, श्वेतम् | draft written |
+| 46 | build | Where is it? तत्र, अत्र, अस्ति | draft written |
+| 47 | recognize | Town game day | draft written |
+| 48 | culture | A home for everything: -आलय words, हिमालयः | draft written |
+| 49 | review | Week 7 review: around town | draft written |
 
 > The separate voiced/unvoiced lesson is dropped for now (no audio is planned).
 
