@@ -17,8 +17,8 @@ export const lesson: Lesson = {
     {
       kind: "explain", id: "hook", title: "The word for home",
       body: [
-        "{आलय|ālaya} means **home**, the place where something lives. You have met it already in {विद्यालयः|vidyālayaḥ} (home of learning) and {देवालयः|devālayaḥ} (home of God).",
-        "In Lesson 43 you added {पुस्तकालयः|pustakālayaḥ}, a home of books. Today it is the famous mountains' turn: {हिमालयः|himālayaḥ}, the **home of snow**.",
+        "{आलय|ālaya} means **home**, the place where something lives. (It is written {आलयः|ālayaḥ} when it stands alone.) You have met it already in {विद्यालयः|vidyālayaḥ} (home of learning) and {देवालयः|devālayaḥ} (home of God).",
+        "In Lesson 43 you added {पुस्तकालयः|pustakālayaḥ}, a home of books. Today: the famous mountains, {हिमालयः|himālayaḥ}, the **home of snow**.",
       ].join("\n"),
       callout: {
         tone: "note",
