@@ -78,6 +78,15 @@ export const lesson: Lesson = {
       ],
     },
     {
+      kind: "exercise", id: "q-snow", type: "choice", reviewItem: true,
+      prompt: "🏔️ Which word means “the home of snow”?",
+      options: [
+        { text: "{हिमालयः|himālayaḥ}", correct: true, why: "Yes: snow + home." },
+        { text: "{विद्यालयः|vidyālayaḥ}", correct: false, why: "That is the school, a home of learning." },
+        { text: "{पुस्तकालयः|pustakālayaḥ}", correct: false, why: "That is the library, a home of books." },
+      ],
+    },
+    {
       kind: "exercise", id: "q-library", type: "tiles", reviewItem: true,
       prompt: "Say “We go to the library.”",
       tiles: ["{वयं|vayaṃ}", "{पुस्तकालयं|pustakālayaṃ}", "{गच्छामः|gacchāmaḥ}", "{गच्छामि|gacchāmi}", "{तत्र|tatra}"],
